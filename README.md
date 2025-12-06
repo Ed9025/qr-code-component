@@ -36,3 +36,4 @@ I learned that less is better trying to apply the DRY philosophie(Don't Repeat Y
 - Frontend Mentor - [@Ed9025](https://www.frontendmentor.io/profile/Ed9025)
 - Facebook - [@edwin.lopez.436074](https://www.facebook.com/edwin.lopez.436074/)
 
+## [QR Code Component Solution](https://Ed9025.github.io/qr-code-component)
